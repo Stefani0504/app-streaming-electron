@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Streaming</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <span class="icon toggle">📖</span>
+                <h2>TV</h2>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item">
+                    <span class="icon">🔍</span> Search
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">🏠</span> Home
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">📺</span> Apple TV+
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">⚽</span> Sports
+                </a>
+                <a href="#" class="nav-item active">
+                    <span class="icon">🛍️</span> Store
+                </a>
+            </nav>
+
+            <div class="sidebar-section">
+                <h3>Channels & Apps</h3>
+                <a href="#" class="nav-item"><span class="icon">🍿</span> Max</a>
+                <a href="#" class="nav-item"><span class="icon">📦</span> Prime Video</a>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>Library</h3>
+                <a href="#" class="nav-item"><span class="icon">🎬</span> Movies</a>
+                <a href="#" class="nav-item"><span class="icon">📺</span> TV Shows</a>
+            </div>
+
+            <div class="sidebar-profile">
+                <div class="avatar"></div>
+                <span>Christopher Pedersen</span>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="main-header">
+                <h1>Store</h1>
+                <button class="btn-add">+</button>
+            </header>
+
+            <section class="hero-banner">
+                <img src="file:///C:/Users/stefani.arsilva/.gemini/antigravity-ide/brain/bd3265a0-b1cd-4a01-bc4b-94bf7124286f/hero_banner_movie_1781653844250.png" alt="Hero Movie" class="hero-image">
+                <div class="hero-overlay">
+                    <h2 class="hero-title">Barbie</h2>
+                    <p class="hero-meta">Comedy • 1 hr 54 min <span class="badge">PG-13</span></p>
+                    <p class="hero-action">Buy or rent it now.</p>
+                </div>
+                <div class="hero-pagination">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </section>
+
+            <section class="category-row">
+                <h3>Top Chart: Movies <span>></span></h3>
+                <div class="carousel" id="movie-carousel">
+                    <div class="card">
+                        <img src="file:///C:/Users/stefani.arsilva/.gemini/antigravity-ide/brain/bd3265a0-b1cd-4a01-bc4b-94bf7124286f/movie_poster_1_1781653854598.png" alt="Movie 1">
+                        <div class="card-info">
+                            <span class="rank">1</span>
+                            <div class="details">
+                                <h4>Cyber City</h4>
+                                <p>2023 • Sci-Fi</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="file:///C:/Users/stefani.arsilva/.gemini/antigravity-ide/brain/bd3265a0-b1cd-4a01-bc4b-94bf7124286f/movie_poster_2_1781653864550.png" alt="Movie 2">
+                        <div class="card-info">
+                            <span class="rank">2</span>
+                            <div class="details">
+                                <h4>Alien Horizon</h4>
+                                <p>2023 • Action</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="file:///C:/Users/stefani.arsilva/.gemini/antigravity-ide/brain/bd3265a0-b1cd-4a01-bc4b-94bf7124286f/movie_poster_3_1781653873723.png" alt="Movie 3">
+                        <div class="card-info">
+                            <span class="rank">3</span>
+                            <div class="details">
+                                <h4>Haunted Manor</h4>
+                                <p>2023 • Horror</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="file:///C:/Users/stefani.arsilva/.gemini/antigravity-ide/brain/bd3265a0-b1cd-4a01-bc4b-94bf7124286f/movie_poster_4_1781653881747.png" alt="Movie 4">
+                        <div class="card-info">
+                            <span class="rank">4</span>
+                            <div class="details">
+                                <h4>Dragon's Flight</h4>
+                                <p>2023 • Fantasy</p>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="card">
+                        <img src="file:///C:/Users/stefani.arsilva/.gemini/antigravity-ide/brain/bd3265a0-b1cd-4a01-bc4b-94bf7124286f/movie_poster_1_1781653854598.png" alt="Movie 5">
+                        <div class="card-info">
+                            <span class="rank">5</span>
+                            <div class="details">
+                                <h4>Cyber City 2</h4>
+                                <p>2024 • Sci-Fi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
